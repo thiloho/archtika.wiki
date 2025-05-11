@@ -1,14 +1,8 @@
-**Getting started**
-- [About archtika]()
-- [Installation and setup]()
-
-***
-
-**Usage**
-- [Content Management]()
-
-***
-
-**Development**
-- [How it works]()
-- [Contributing]()
+- **Getting started**
+  - [About archtika](https://github.com/archtika/archtika/wiki/About-archtika)
+  - [Installation and setup](https://github.com/archtika/archtika/wiki/Installation-and-setup)
+- **Usage**
+  - [Content Management](https://github.com/archtika/archtika/wiki/Content-Management)
+- **Development**
+  - [How it works](https://github.com/archtika/archtika/wiki/How-it-works)
+  - [Contributing](https://github.com/archtika/archtika/wiki/Contributing)
